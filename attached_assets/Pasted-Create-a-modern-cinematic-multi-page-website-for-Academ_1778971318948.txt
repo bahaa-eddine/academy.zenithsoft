@@ -1,0 +1,172 @@
+Create a modern cinematic multi-page website for “Academy ZenithSoft”, a premium professional training academy specialized in new technologies and digital transformation.
+
+The website must be fully bilingual (French and English) with a language switcher.
+
+The visual identity should be futuristic, elegant, immersive, and corporate, inspired by Apple, Stripe, Linear, and modern AI startups.
+
+STYLE & DESIGN:
+- Cinematic UI/UX
+- Smooth animations and transitions
+- Glassmorphism effects
+- Dynamic gradients
+- Dark mode with premium lighting
+- Clean typography
+- Interactive hover effects
+- Video backgrounds and subtle motion effects
+- Fully responsive design
+- High-end professional SaaS aesthetic
+- Elegant micro-interactions
+- AI-inspired futuristic visuals
+- Premium corporate identity
+
+MAIN PAGES:
+
+1. HOME PAGE
+- Fullscreen cinematic hero section
+- Animated background related to AI and technology
+- Powerful headline introducing Academy ZenithSoft
+- Short presentation of the academy
+- CTA buttons:
+  “Découvrir les formations”
+  “Nous contacter”
+- Showcase of technologies:
+  Java, Spring Boot, Azure, DevSecOps, Artificial Intelligence, Cloud Computing, Cybersecurity, Data Engineering, Kubernetes, Docker, Python, React, Machine Learning
+- Statistics section:
+  number of students, certifications, trainers, partner companies
+- Testimonials carousel
+- Partners and certifications logos
+- Success stories section
+- Corporate training highlights
+- Animated call-to-action sections
+- Premium footer with social links and navigation
+
+2. TRAINING & SPECIALTIES PAGE
+- Detailed sections for each specialization:
+  - Java & Spring Boot
+  - Microsoft Azure
+  - DevSecOps & CI/CD
+  - Artificial Intelligence & Machine Learning
+  - Cloud & Kubernetes
+  - Cybersecurity
+  - Data Engineering & Analytics
+  - React & Modern Frontend
+- Each training must contain:
+  - description
+  - duration
+  - level
+  - objectives
+  - technologies used
+  - certifications
+  - career opportunities
+- Interactive cards with modern animations
+- Training filtering system by category
+- Beautiful technology icons
+- Animated progress and learning paths
+- Enrollment CTA buttons
+
+3. EXPERTS & TRAINERS PAGE
+- Professional trainer and expert profiles
+- Photos with cinematic styling
+- Certifications and expertise
+- Industry experience
+- LinkedIn integration for each profile
+- Display LinkedIn icon prominently on every profile card
+- Clicking the LinkedIn icon opens the trainer’s profile
+- Add optional social icons:
+  GitHub, X/Twitter, Email
+- Animated profile cards
+- Glassmorphism design
+- Hover glow effects
+- Card elevation animations
+- Expertise tags:
+  Java, Azure, AI, DevSecOps, Kubernetes, Cybersecurity, Data Engineering
+- Academy values and teaching methodology section
+- Premium responsive team grid layout
+
+4. ENTERPRISE SOLUTIONS PAGE
+- Corporate training offers
+- Digital transformation consulting
+- Tailored programs for companies
+- AI transformation services
+- DevSecOps implementation support
+- Enterprise partnership section
+- Business-oriented CTA sections
+- Professional corporate design
+
+5. BLOG / INSIGHTS PAGE
+- Articles about:
+  AI, Cloud, DevOps, Cybersecurity, Emerging Technologies
+- Featured articles section
+- Modern blog card layout
+- Search and category filtering
+- Smooth reading experience
+- Modern editorial design
+
+6. CONTACT & LOCATION PAGE
+- Elegant contact form
+- Interactive map integration
+- Academy location and contact information
+- WhatsApp integration
+- Social media links
+- FAQ section
+- Appointment booking CTA
+- Professional contact cards
+- Modern responsive layout
+
+ADDITIONAL FEATURES:
+- Fully bilingual content (French and English)
+- French as default language
+- Smooth language switcher
+- SEO optimized structure
+- Accessibility friendly
+- Fast loading performance
+- Smooth scrolling
+- Framer Motion animations
+- Modern component architecture
+- Optimized for desktop, tablet, and mobile
+- Premium loading animations
+- Sticky transparent navbar
+- Animated section transitions
+- Dynamic cursor effects
+- Modern SaaS navigation system
+
+BRANDING:
+Name: Academy ZenithSoft
+
+Positioning:
+Premium technology academy for professional training and digital transformation.
+
+Target audience:
+- Students
+- IT professionals
+- Engineers
+- Companies
+- Organizations seeking digital upskilling
+
+VISUAL INSPIRATION:
+- Apple
+- Stripe
+- Linear
+- Vercel
+- OpenAI
+- Modern AI SaaS platforms
+
+COLOR PALETTE:
+- Dark premium background
+- Electric blue gradients
+- Purple AI-inspired highlights
+- Soft neon lighting
+- Elegant white typography
+
+GENERATE:
+- Complete UI/UX structure
+- Modern navigation system
+- Responsive premium layout
+- Realistic bilingual content
+- High-end cinematic web experience
+- Modern reusable components
+- Beautiful animations
+- Consistent design system
+- Professional typography hierarchy
+- Realistic academy branding
+- Production-ready frontend structure

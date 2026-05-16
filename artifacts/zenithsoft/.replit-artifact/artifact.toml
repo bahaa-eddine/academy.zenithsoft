@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Academy ZenithSoft"
+version = "1.0.0"
+id = "artifacts/zenithsoft"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 22986
+
+[services.development]
+run = "pnpm --filter @workspace/zenithsoft run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/zenithsoft", "run", "build" ]
+publicDir = "artifacts/zenithsoft/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "22986"
+BASE_PATH = "/"
