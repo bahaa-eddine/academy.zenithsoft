@@ -151,22 +151,12 @@ export default function Formations() {
                   className="group p-6 rounded-2xl bg-card border border-border hover:border-primary/50 transition-all hover:-translate-y-1 hover:shadow-[0_8px_30px_rgba(59,130,246,0.1)] flex flex-col h-full relative overflow-hidden"
                   data-testid={`card-formation-${form.id}`}
                 >
-                  {/* Background icon */}
-                  <div className="absolute top-0 right-0 p-4 opacity-5 group-hover:opacity-15 transition-opacity transform group-hover:scale-110 group-hover:-rotate-12 duration-500 text-primary">
-                    {ICONS[form.id]}
-                  </div>
-
                   {/* Header: category badge + code */}
                   <div className="flex items-center justify-between mb-4 relative z-10">
-                    <div className="flex items-center gap-2">
-                      <div className="text-primary/70">
-                        {ICONS_SM[form.id]}
-                      </div>
-                      <Badge variant="outline" className="bg-primary/10 text-primary border-primary/20 text-xs">
-                        {form.category}
-                      </Badge>
-                    </div>
-                    <span className="text-xs font-mono text-muted-foreground/60 bg-card border border-border/50 px-2 py-0.5 rounded">
+                    <Badge variant="outline" className="bg-primary/10 text-primary border-primary/20 text-xs">
+                      {form.category}
+                    </Badge>
+                    <span className="text-xs font-mono text-muted-foreground/60 bg-background border border-border/50 px-2 py-0.5 rounded">
                       {form.code}
                     </span>
                   </div>
@@ -178,17 +168,10 @@ export default function Formations() {
                     {desc}
                   </p>
 
-                  <div className="space-y-3 mb-5 relative z-10">
+                  <div className="mb-5 relative z-10">
                     <div className="flex items-center gap-2 text-sm">
                       <Clock size={14} className="text-primary shrink-0" />
                       <span>{form.duration}</span>
-                    </div>
-                    <div className="flex flex-wrap gap-1.5">
-                      {form.tech.map(tech => (
-                        <span key={tech} className="px-2 py-0.5 text-xs rounded-md bg-background border border-border/60 text-muted-foreground">
-                          {tech}
-                        </span>
-                      ))}
                     </div>
                   </div>
 

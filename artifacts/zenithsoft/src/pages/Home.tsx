@@ -23,21 +23,11 @@ export default function Home() {
           style={{ y, opacity }}
           className="relative z-10 container mx-auto px-4 flex flex-col items-center text-center gap-8"
         >
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, ease: "easeOut" }}
-            className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-sm font-medium mb-4"
-          >
-            <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-            {language === "fr" ? "Nouvelle session : Inscriptions ouvertes" : "New session: Registrations open"}
-          </motion.div>
-
           <motion.h1 
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.1, ease: "easeOut" }}
-            className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-white to-white/60 max-w-5xl"
+            className="text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-transparent bg-clip-text bg-gradient-to-br from-foreground to-foreground/70 dark:from-white dark:to-white/60 max-w-5xl"
           >
             {language === "fr" ? "Formez les Leaders Technologiques de Demain" : "Train Tomorrow's Technology Leaders"}
           </motion.h1>
@@ -49,8 +39,8 @@ export default function Home() {
             className="text-lg md:text-xl text-muted-foreground max-w-2xl font-light"
           >
             {language === "fr" 
-              ? "L'académie d'excellence pour l'ingénierie logicielle, le cloud, la data et l'intelligence artificielle. Formations immersives pour professionnels exigeants."
-              : "The academy of excellence for software engineering, cloud, data, and artificial intelligence. Immersive training for demanding professionals."}
+              ? "Votre académie de référence pour toutes vos formations digitales et technologiques. Des parcours sur mesure pour développeurs, managers et équipes IT."
+              : "Your reference academy for all digital and technology training. Tailored programs for developers, managers, and IT teams."}
           </motion.p>
 
           <motion.div 
