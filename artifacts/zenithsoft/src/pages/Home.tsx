@@ -1,15 +1,11 @@
 import { useLanguage } from "@/contexts/LanguageContext";
 import { AnimatedBackground } from "@/components/AnimatedBackground";
+import { TechMarquee } from "@/components/TechMarquee";
 import { Button } from "@/components/ui/button";
 import { motion, useScroll, useTransform, useInView } from "framer-motion";
 import { Link } from "wouter";
 import { useRef, useEffect, useState, useCallback } from "react";
-import { ChevronRight, ArrowRight, ChevronLeft, Cloud, Server } from "lucide-react";
-import { 
-  SiSpring, SiDocker, 
-  SiKubernetes, SiPython, SiReact, SiTensorflow, SiGooglecloud,
-  SiVercel, SiStripe, SiLinear, SiOpenai
-} from "react-icons/si";
+import { ChevronRight, ArrowRight, ChevronLeft } from "lucide-react";
 
 export default function Home() {
   const { language } = useLanguage();
@@ -82,44 +78,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Tech Marquee */}
-      <section className="py-16 border-y border-border bg-card/30 overflow-hidden relative">
-        <div className="absolute inset-y-0 left-0 w-32 bg-gradient-to-r from-background to-transparent z-10" />
-        <div className="absolute inset-y-0 right-0 w-32 bg-gradient-to-l from-background to-transparent z-10" />
-        
-        <div className="flex whitespace-nowrap gap-16 animate-[marquee_30s_linear_infinite] mb-8">
-          {[...Array(2)].map((_, i) => (
-            <div key={`row1-${i}`} className="flex gap-16 items-center text-muted-foreground/50">
-              <Server size={48} className="hover:text-primary transition-colors" />
-              <SiSpring size={48} className="hover:text-primary transition-colors" />
-              <Cloud size={48} className="hover:text-primary transition-colors" />
-              <SiDocker size={48} className="hover:text-primary transition-colors" />
-              <SiKubernetes size={48} className="hover:text-primary transition-colors" />
-              <SiPython size={48} className="hover:text-primary transition-colors" />
-              <SiReact size={48} className="hover:text-primary transition-colors" />
-              <SiTensorflow size={48} className="hover:text-primary transition-colors" />
-              <Cloud size={48} className="hover:text-primary transition-colors" />
-              <SiGooglecloud size={48} className="hover:text-primary transition-colors" />
-            </div>
-          ))}
-        </div>
-        <div className="flex whitespace-nowrap gap-16 animate-[marquee_40s_linear_infinite_reverse]">
-          {[...Array(2)].map((_, i) => (
-            <div key={`row2-${i}`} className="flex gap-16 items-center text-muted-foreground/30">
-              <SiReact size={32} className="hover:text-primary transition-colors" />
-              <SiKubernetes size={32} className="hover:text-primary transition-colors" />
-              <SiDocker size={32} className="hover:text-primary transition-colors" />
-              <Cloud size={32} className="hover:text-primary transition-colors" />
-              <SiPython size={32} className="hover:text-primary transition-colors" />
-              <Server size={32} className="hover:text-primary transition-colors" />
-              <SiSpring size={32} className="hover:text-primary transition-colors" />
-              <Cloud size={32} className="hover:text-primary transition-colors" />
-              <SiGooglecloud size={32} className="hover:text-primary transition-colors" />
-              <SiTensorflow size={32} className="hover:text-primary transition-colors" />
-            </div>
-          ))}
-        </div>
-      </section>
+      <TechMarquee />
 
       {/* Stats Section */}
       <StatsSection />
@@ -127,8 +86,6 @@ export default function Home() {
       {/* Testimonials Carousel */}
       <TestimonialsSection />
 
-      {/* Partners Section */}
-      <PartnersSection />
 
       {/* Features / Why Us */}
       <section className="py-32 bg-background relative border-t border-border">
@@ -367,37 +324,3 @@ function TestimonialsSection() {
   );
 }
 
-function PartnersSection() {
-  const { language } = useLanguage();
-  
-  return (
-    <section className="py-24 bg-card/50 border-t border-border">
-      <div className="container mx-auto px-4 text-center">
-        <h2 className="text-2xl md:text-3xl font-bold mb-12 text-muted-foreground">
-          {language === "fr" ? "Ils nous font confiance" : "They trust us"}
-        </h2>
-        
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-6 max-w-5xl mx-auto">
-          {[
-            { icon: <SiVercel size={40} />, name: "Vercel" },
-            { icon: <SiStripe size={40} />, name: "Stripe" },
-            { icon: <SiLinear size={40} />, name: "Linear" },
-            { icon: <SiOpenai size={40} />, name: "OpenAI" }
-          ].map((partner, i) => (
-            <motion.div 
-              key={i}
-              initial={{ opacity: 0, scale: 0.9 }}
-              whileInView={{ opacity: 1, scale: 1 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1 }}
-              className="p-8 rounded-2xl bg-background/50 backdrop-blur border border-border/50 flex flex-col items-center justify-center gap-4 text-muted-foreground hover:text-foreground hover:border-primary/30 transition-all hover:bg-background shadow-sm"
-            >
-              {partner.icon}
-              <span className="font-semibold">{partner.name}</span>
-            </motion.div>
-          ))}
-        </div>
-      </div>
-    </section>
-  );
-}

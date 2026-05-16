@@ -176,11 +176,7 @@ export default function Formations() {
                       <span key={t} className="px-2 py-1 text-xs rounded bg-white/5 border border-white/10">{t}</span>
                     ))}
                   </div>
-                  <div className="text-sm border-t border-border pt-4">
-                    <span className="text-muted-foreground mr-2">{language === "fr" ? "Certif:" : "Cert:"}</span>
-                    <span className="font-medium">{form.cert}</span>
                   </div>
-                </div>
                 
                 <Button className="w-full rounded-xl group-hover:shadow-[0_0_20px_rgba(59,130,246,0.3)] transition-all relative z-10" asChild>
                   <Link href="/contact">{language === "fr" ? "S'inscrire" : "Enroll Now"}</Link>
